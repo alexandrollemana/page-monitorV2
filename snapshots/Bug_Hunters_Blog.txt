@@ -7,7 +7,14 @@ Google's goal is to make it easier for ourselves, and the rest of the world, to 
 BLOGS
 showValues
 
-FILTERS (81 ARTICLES)
+FILTERS (82 ARTICLES)
+
+JESSICA SCHÄFER, ANNA HUPA | NOV 11, 2026
+
+That’s a wrap on ESCAL8 2026: Agentic Hacking in the Lion City
+Check out this blog post for more about ESCAL8 2026, Google’s annual flagship security conference consisting of three high-intensity days of vulnerability research, competitive hacking, and technical education.
+Read more
+arrow_forward
 
 ANNA HUPA, PALOMA SIMON, GERARDO FERNANDEZ | OCT 29, 2026
 
@@ -71,13 +78,6 @@ Bit Rot Doesn't Always Increase Entropy – A Story from the Archives
 This blog post takes us back to 2010, retracing and incident where a statistical anomaly led to the discovery of a subtle flaw in the way we were using a security-critical library.
 Read more
 arrow_forward
-
-SOPHIE SCHMIEG, CHRISTIANE PETERS, ANDY WARNER | JUN 1, 2026
-
-Where to Go Next with Quantum-Safe Certificates
-This blog post explores how Google thinks about the development and deployment of quantum-safe digital signatures.
-Read more
-arrow_forward
 Items per page:
 10
-1 – 10 of 81
+1 – 10 of 82
