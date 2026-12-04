@@ -7,7 +7,14 @@ Google's goal is to make it easier for ourselves, and the rest of the world, to 
 BLOGS
 showValues
 
-FILTERS (82 ARTICLES)
+FILTERS (83 ARTICLES)
+
+DAVID SZABO | DEC 3, 2026
+
+Defending the Confused Deputy: Why AI Agents Need More Than Just System-Prompt Guardrails
+This post describes our Confused Deputy CTF, and then focuses on why prompt-only guardrails are not sufficient and what they should be supplemented with. It ends by sharing some practical takeaways for building secure agents.
+Read more
+arrow_forward
 
 JESSICA SCHÄFER, ANNA HUPA | NOV 11, 2026
 
@@ -71,13 +78,6 @@ Bug Hunting on Gemini Spark
 Gemini Spark brings a persistent agent to the Gemini App. Learn how to approach security testing for this new paradigm and focus on high-impact bugs.
 Read more
 arrow_forward
-
-DAMIAN MENSCHER | JUN 4, 2026
-
-Bit Rot Doesn't Always Increase Entropy – A Story from the Archives
-This blog post takes us back to 2010, retracing and incident where a statistical anomaly led to the discovery of a subtle flaw in the way we were using a security-critical library.
-Read more
-arrow_forward
 Items per page:
 10
-1 – 10 of 82
+1 – 10 of 83
