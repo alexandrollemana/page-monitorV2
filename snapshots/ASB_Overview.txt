@@ -5,7 +5,7 @@ Docs
 Security
 AOSP bulletins
 Was this helpful?
-Android Security Bulletins
+Android Security Bulletins 
 
 Monthly device updates are an important tool to keep Android users safe and protect their devices. This page contains the available Android Security Bulletins, which provide fixes for possible issues affecting devices running Android. Android device and chipset manufacturers may also publish security vulnerability details specific to their products, such as:
 

@@ -4,7 +4,7 @@ AOSP
 Docs
 Security
 Was this helpful?
-Security updates and resources
+Security updates and resources 
 
 The Android security team is responsible for managing security vulnerabilities discovered in the Android platform and many of the core Android apps bundled with Android devices.
 
